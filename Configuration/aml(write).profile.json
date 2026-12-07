@@ -20,6 +20,13 @@
       "AutomationMLEdition": 1,
       "ContentType": 0,
       "PasswordHash": null
+    },
+	{
+      "UserName": null,
+      "Folder": "Exchange/SharedAMLDocuments/AMLEd3",
+      "AutomationMLEdition": 3,
+      "ContentType": 0,
+      "PasswordHash": null
     }
   ],
   "BackupData": {
