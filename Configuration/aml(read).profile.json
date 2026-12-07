@@ -20,7 +20,14 @@
       "AutomationMLEdition": 1,
       "ContentType": 0,
       "PasswordHash": null
-    }
+    },
+	{
+  	  "UserName": "DKADPL8HpCTnd6E",
+  	  "Folder": null,
+  	  "AutomationMLEdition": 3,
+  	  "ContentType": 0,
+  	  "PasswordHash": null
+	}  
   ],
   "LibraryCollectionData": [
     {
