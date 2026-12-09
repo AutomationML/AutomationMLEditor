@@ -5,7 +5,7 @@
   "ServiceName": "AML.Release",
   "ServerName": "automationml.ovgu.de",
   "PortNumber": 0,
-  "BaseAddress": "remote.php/dav/files/%UserName",
+  "BaseAddress": "remote.php/dav/files/%UserName/Public",
   "LibraryData": [
     {
       "UserName": null,
